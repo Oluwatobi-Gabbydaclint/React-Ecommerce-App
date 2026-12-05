@@ -12,6 +12,7 @@ import './App.css'
 function App() {
 
   return (
+    <AuthProvider>
     <div class="app">
       <Navbar />
       <Routes>
@@ -21,9 +22,8 @@ function App() {
         <Route path="/checkout" element={<Checkout />}/>
         <Route path="*"  element={<PageNotFound />} />
       </Routes>
-
-
     </div>
+    </AuthProvider>
   )
 }
 
